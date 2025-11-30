@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🌸 Flower Classifier AI</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="lang-toggle">
+    <button id="langBtn">🌐 English</button>
+  </div>
+
+  <div class="container">
+    <h1 id="title">🌼 Flower Classifier AI</h1>
+    <p id="subtitle">Upload or capture a flower photo, and our AI will identify it!</p>
+
+    <div class="upload-section">
+      <input type="file" id="fileInput" accept="image/*" hidden>
+      <button id="uploadBtn">📂 Upload Flower Image</button>
+      <button id="cameraBtn">📸 Capture Using Camera</button>
+      <button id="clearBtn" class="secondary">🧹 Clear</button>
+    </div>
+
+    <div class="preview">
+      <video id="camera" autoplay hidden></video>
+      <canvas id="snapshot" hidden></canvas>
+      <img id="previewImage" src="" alt="Preview" hidden />
+    </div>
+
+    <div class="actions">
+      <button id="predictBtn" class="primary">🔍 Detect Flower</button>
+    </div>
+
+    <div id="result" class="result"></div>
+
+    <canvas id="confidenceChart" width="400" height="200" hidden></canvas>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
